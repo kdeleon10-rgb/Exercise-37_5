@@ -1,0 +1,15 @@
+{
+    "java.project.sourcePaths": [
+        "."
+    ],
+    "java.project.referencedLibraries": [
+        "/Users/sammydeleon/Downloads/javafx-sdk-17.0.19/lib/javafx-swt.jar",
+        "/Users/sammydeleon/Downloads/javafx-sdk-17.0.19/lib/javafx.base.jar",
+        "/Users/sammydeleon/Downloads/javafx-sdk-17.0.19/lib/javafx.controls.jar",
+        "/Users/sammydeleon/Downloads/javafx-sdk-17.0.19/lib/javafx.fxml.jar",
+        "/Users/sammydeleon/Downloads/javafx-sdk-17.0.19/lib/javafx.graphics.jar",
+        "/Users/sammydeleon/Downloads/javafx-sdk-17.0.19/lib/javafx.media.jar",
+        "/Users/sammydeleon/Downloads/javafx-sdk-17.0.19/lib/javafx.swing.jar",
+        "/Users/sammydeleon/Downloads/javafx-sdk-17.0.19/lib/javafx.web.jar"
+    ]
+}
